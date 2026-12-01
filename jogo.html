@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TermoByte - Jogo</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <a href="index.html"><img src="logo.svg" alt="TermoByte" class="logo pequeno"></a>
+  <p>Digite no teclado. Enter envia, Backspace apaga.</p>
+
+  <!-- O JavaScript cria os quadradinhos aqui dentro -->
+  <div id="tabuleiro"></div>
+
+  <!-- Aqui aparecem os avisos para o jogador -->
+  <p id="mensagem"></p>
+
+  <!-- Recarrega a página: sorteia uma nova palavra -->
+  <button onclick="location.reload()">Jogar de novo</button>
+  <a href="index.html" class="link">Início</a>
+
+  <script src="script.js"></script>
+</body>
+</html>

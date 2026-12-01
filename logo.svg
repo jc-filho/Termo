@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 64" width="200" height="64">
+  <!-- Três quadradinhos do jogo, com os símbolos de código: < / > -->
+  <rect x="4"   y="4" width="56" height="56" rx="8" fill="#3aa394"/>
+  <rect x="72"  y="4" width="56" height="56" rx="8" fill="#d3ad69"/>
+  <rect x="140" y="4" width="56" height="56" rx="8" fill="#5b4f70"/>
+  <g font-family="Courier New, monospace" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">
+    <text x="32"  y="45">&lt;</text>
+    <text x="100" y="45">/</text>
+    <text x="168" y="45">&gt;</text>
+  </g>
+</svg>

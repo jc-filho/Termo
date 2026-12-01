@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TermoByte</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <!-- Logo e nome do projeto -->
+  <img src="logo.svg" alt="Logo do TermoByte" class="logo">
+  <h1>TermoByte</h1>
+  <p>Adivinhe a palavra e veja os algoritmos funcionando.</p>
+
+  <!-- Botão que leva para o jogo -->
+  <a href="jogo.html" class="botao">▶ Jogar</a>
+
+  <!-- COMO JOGAR -->
+  <div class="cartao">
+    <h2>Como jogar</h2>
+    <ol>
+      <li>O computador sorteia uma palavra secreta de <b>5 letras</b>.</li>
+      <li>Você tem <b>6 tentativas</b> para descobrir qual é.</li>
+      <li>Digite no teclado, use <b>Backspace</b> para apagar e <b>Enter</b> para enviar.</li>
+      <li>Depois de cada tentativa, as cores mostram quão perto você está:</li>
+    </ol>
+
+    <!-- Exemplo visual (palavra secreta: GATOS) -->
+    <div class="exemplo">
+      <div class="quadrado certa">G</div>
+      <div class="quadrado lugar">T</div>
+      <div class="quadrado errada">R</div>
+      <div class="quadrado errada">E</div>
+      <div class="quadrado errada">M</div>
+    </div>
+    <p><span class="cor certa">Verde</span> letra certa no lugar certo<br>
+       <span class="cor lugar">Amarelo</span> a letra existe, mas em outro lugar<br>
+       <span class="cor errada">Cinza</span> a letra não existe na palavra</p>
+  </div>
+
+  <!-- SOBRE O PROJETO -->
+  <div class="cartao">
+    <h2>Sobre o projeto</h2>
+    <p><b>Problema que resolve:</b> é um jogo de adivinhar palavras que mostra, na prática,
+       como um programa recebe dados, toma decisões e repete tarefas.</p>
+    <p><b>Disciplina:</b> Algoritmos e Estruturas de Dados I (AV2)<br>
+       <b>Feito com:</b> HTML, CSS e JavaScript<br>
+       <b>Integrantes:</b> [escreva aqui os nomes do grupo]</p>
+
+    <h3>Onde estão os fundamentos da disciplina?</h3>
+    <table>
+      <tr><th>Fundamento</th><th>No jogo</th></tr>
+      <tr><td>Entrada de dados</td><td>As teclas que o jogador aperta</td></tr>
+      <tr><td>Saída de dados</td><td>Letras, cores e mensagens na tela</td></tr>
+      <tr><td>Condicionais (if)</td><td>Decidir se a letra é verde, amarela ou cinza; se ganhou ou perdeu</td></tr>
+      <tr><td>Laços (for)</td><td>Criar os 30 quadrados e conferir as 5 letras de cada palavra</td></tr>
+    </table>
+  </div>
+
+</body>
+</html>

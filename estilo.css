@@ -1,0 +1,78 @@
+/* ===== Página ===== */
+body {
+  font-family: Arial, sans-serif;
+  background: #3b3347;
+  color: white;
+  text-align: center;
+}
+
+/* ===== Tabuleiro: uma grade com 5 colunas ===== */
+#tabuleiro {
+  display: grid;
+  grid-template-columns: repeat(5, 60px);
+  gap: 6px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+/* ===== Cada quadradinho ===== */
+.quadrado {
+  width: 60px;
+  height: 60px;
+  border: 2px solid #8a7fa0;
+  border-radius: 6px;
+  font-size: 30px;
+  font-weight: bold;
+  /* Centraliza a letra dentro do quadrado */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== Cores do resultado (o JavaScript coloca essas classes) ===== */
+.certa  { background: #3aa394; border-color: #3aa394; }  /* verde: letra e lugar certos */
+.lugar  { background: #d3ad69; border-color: #d3ad69; }  /* amarelo: letra existe, lugar errado */
+.errada { background: #312a3c; border-color: #312a3c; }  /* cinza: letra não existe */
+
+/* ===== Mensagem ===== */
+#mensagem {
+  font-size: 18px;
+  height: 24px;
+}
+
+/* ===== Página inicial ===== */
+.logo { width: 200px; }
+.logo.pequeno { width: 130px; }
+
+/* Botões e links */
+.botao, button {
+  display: inline-block;
+  background: #3aa394;
+  color: white;
+  font-size: 20px;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.link { color: #d3ad69; margin-left: 12px; }
+
+/* Caixas de texto */
+.cartao {
+  background: #4a4058;
+  max-width: 520px;
+  margin: 24px auto;
+  padding: 16px 24px;
+  border-radius: 12px;
+  text-align: left;
+}
+.cartao ol { padding-left: 20px; }
+
+/* Exemplo de linha colorida */
+.exemplo { display: flex; gap: 6px; justify-content: center; margin: 12px 0; }
+.cor { font-weight: bold; padding: 2px 8px; border-radius: 4px; }
+
+/* Tabela dos fundamentos */
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #8a7fa0; padding: 6px; }
