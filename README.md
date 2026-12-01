@@ -1,4 +1,4 @@
-# 🟩 TermoByte
+# 🟩 Termo
 
 Jogo de adivinhar palavras inspirado no Termo/Wordle, feito com **HTML, CSS e JavaScript**. Projeto da AV2 de **Algoritmos e Estruturas de Dados I** · Engenharia de Software · UniCatólica RN · 2026.2.
 
