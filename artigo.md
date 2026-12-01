@@ -1,6 +1,6 @@
-# Como funciona o TermoByte
+# Como funciona o 
 
-O jogo (nome: **TermoByte**) tem duas páginas e três arquivos principais. Cada um tem um trabalho diferente:
+O jogo (nome: **Termo**) tem duas páginas e três arquivos principais. Cada um tem um trabalho diferente:
 
 | Arquivo | Linguagem | O que faz |
 |---|---|---|
@@ -99,10 +99,3 @@ document.addEventListener("keydown", aoApertarTecla); // começa a ouvir o tecla
 4. As cores aparecem → `pintarLinha`
 5. O jogo vê se acabou → `verificarFim`
 
-## Desafios para a turma
-
-- Trocar as cores no CSS.
-- Acrescentar mais palavras na lista.
-- Mudar o número de tentativas.
-- Fazer a mensagem de vitória ficar verde.
-- Avançado: tratar letras repetidas na palavra (hoje duas letras iguais podem ficar amarelas).
